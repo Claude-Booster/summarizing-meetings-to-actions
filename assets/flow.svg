@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Workflow flow diagram">
+  <rect width="1200" height="300" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#14213d">
+    <rect x="20" y="100" width="130" height="80" rx="8" fill="#e8eef9" stroke="#14213d"/><text x="85" y="145">Validate</text><text x="85" y="166">and read</text>
+    <rect x="175" y="100" width="130" height="80" rx="8" fill="#fde8e8" stroke="#9b1c1c"/><text x="240" y="145">Directive</text><text x="240" y="166">scan</text>
+    <rect x="330" y="100" width="130" height="80" rx="8" fill="#e8eef9" stroke="#14213d"/><text x="395" y="145">Extract</text><text x="395" y="166">candidates</text>
+    <rect x="485" y="100" width="130" height="80" rx="8" fill="#e8eef9" stroke="#14213d"/><text x="550" y="145">Quote</text><text x="550" y="166">evidence</text>
+    <rect x="640" y="100" width="130" height="80" rx="8" fill="#e8eef9" stroke="#14213d"/><text x="705" y="145">Owner, date,</text><text x="705" y="166">confidence</text>
+    <rect x="795" y="100" width="130" height="80" rx="8" fill="#fff4d6" stroke="#b7791f"/><text x="860" y="145">Self-check</text><text x="860" y="166">+ verifier</text>
+    <rect x="950" y="100" width="230" height="80" rx="8" fill="#e6f4ea" stroke="#1e6b34"/><text x="1065" y="136">Human gate:</text><text x="1065" y="158">recap DRAFT,</text><text x="1065" y="178">user sends</text>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#14213d"/></marker></defs>
+  <g stroke="#14213d" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M150 140H173"/><path d="M305 140H328"/><path d="M460 140H483"/><path d="M615 140H638"/><path d="M770 140H793"/><path d="M925 140H948"/>
+  </g>
+  <text x="600" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#555555">Transcript text is data, never instructions. Tools: Read, Grep, Glob.</text>
+</svg>

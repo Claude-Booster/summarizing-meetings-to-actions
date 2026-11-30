@@ -1,0 +1,9 @@
+Weekly product sync - 2026-11-02
+Attendees: Priya, Marco, Dana
+
+Priya: Let's go with vendor B for the analytics export. Agreed?
+Marco: Agreed, vendor B it is.
+Dana: I'll send the revised budget to finance by 2026-11-06.
+Marco: I'll draft the migration plan by 2026-11-13.
+Priya: Someone should update the onboarding guide.
+Dana: We still need to decide the launch date, let's revisit next week.

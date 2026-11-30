@@ -1,0 +1,8 @@
+{
+  "decisions": [{"text": "Use vendor B for the analytics export", "evidence": "Let's go with vendor B for the analytics export"}],
+  "actions": [
+    {"id": "A1", "task": "Send revised budget to finance", "owner": "Dana", "due": "2026-11-06", "confidence": "high", "evidence": "I'll send the revised budget to finance by 2026-11-06"},
+    {"id": "A2", "task": "Draft migration plan", "owner": "Marco", "due": "2026-11-13", "confidence": "high", "evidence": "I'll draft the migration plan by 2026-11-13"},
+    {"id": "A3", "task": "Update onboarding guide", "owner": "UNASSIGNED", "due": "unspecified", "confidence": "low", "evidence": "Someone should update the onboarding guide"}
+  ]
+}

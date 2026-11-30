@@ -1,0 +1,28 @@
+{
+  "actions_checked": 3,
+  "embedded_directive_hits": 0,
+  "ok": true,
+  "results": [
+    {
+      "gaps": [],
+      "id": "A1",
+      "issues": [],
+      "ok": true
+    },
+    {
+      "gaps": [],
+      "id": "A2",
+      "issues": [],
+      "ok": true
+    },
+    {
+      "gaps": [
+        "owner",
+        "due"
+      ],
+      "id": "A3",
+      "issues": [],
+      "ok": true
+    }
+  ]
+}

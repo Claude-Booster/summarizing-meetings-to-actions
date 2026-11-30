@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Summarizing Meetings to Actions banner">
+  <rect width="1200" height="260" fill="#14213d"/>
+  <rect x="0" y="244" width="1200" height="16" fill="#fca311"/>
+  <text x="60" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Summarizing Meetings to Actions</text>
+  <text x="60" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#e5e5e5">Transcript in. Evidence-backed decisions, owners and due dates out.</text>
+  <text x="60" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#fca311">Never invents. Never sends. Read-only tools.</text>
+</svg>

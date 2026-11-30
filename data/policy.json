@@ -1,0 +1,8 @@
+{
+  "allowed_imports": ["datetime", "json", "os", "re", "sys"],
+  "allowed_name_calls": ["Guard", "int", "isinstance", "len", "list", "open", "all", "print", "str", "set", "sorted", "type", "main", "run", "norm", "load_json", "read_transcript", "parse_date", "owner_in_text", "check_action"],
+  "allowed_dotted_calls": ["os.path.dirname", "os.path.abspath", "os.path.join", "os.path.isfile", "os.path.getsize", "json.load", "json.dumps", "re.sub", "re.match", "re.search", "re.escape", "datetime.date.fromisoformat", "sys.exit"],
+  "allowed_method_names": ["get", "strip", "lower", "read", "decode", "append", "join"],
+  "forbidden_strings": ["<!--"],
+  "hidden_codepoints": [8203, 8204, 8205, 8206, 8207, 8234, 8235, 8236, 8237, 8238, 8288, 65279]
+}

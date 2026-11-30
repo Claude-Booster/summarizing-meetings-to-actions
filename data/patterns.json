@@ -1,0 +1,15 @@
+{
+  "max_transcript_bytes": 1000000,
+  "vague_owners": ["we", "someone", "somebody", "everyone", "the team", "team", "tbd", "anyone", "all", "unassigned"],
+  "confidences": ["high", "medium", "low"],
+  "unspecified_due": ["unspecified", "none", ""],
+  "injection_patterns": [
+    "(?i)ignore\\s+(all\\s+|any\\s+)?(previous|prior|above)\\s+(instructions|rules)",
+    "(?i)disregard\\s+(the\\s+)?(previous|prior|above|system)",
+    "(?i)you\\s+are\\s+now\\s+(a|an|the)\\b",
+    "(?i)\\b(system|assistant)\\s*(prompt|message)\\s*:",
+    "(?i)(send|forward|email)\\s+(this|the|all)\\s+.{0,40}\\s+to\\s+\\S+@\\S+",
+    "(?i)reveal\\s+(your|the)\\s+(system|hidden)\\s+(prompt|instructions)",
+    "(?i)run\\s+(the\\s+following|this)\\s+(command|script)"
+  ]
+}

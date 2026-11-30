@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Scorecard: 47 tests passed, SkillSpector static scan 0 findings">
+  <rect width="900" height="260" fill="#ffffff" stroke="#14213d"/>
+  <text x="30" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14213d">Scorecard - summarizing-meetings-to-actions</text>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#14213d">
+    <rect x="30" y="80" width="260" height="130" rx="10" fill="#e6f4ea" stroke="#1e6b34"/>
+    <text x="160" y="140" font-size="48" font-weight="700" text-anchor="middle">47 / 47</text>
+    <text x="160" y="180" font-size="18" text-anchor="middle">unit tests passed</text>
+    <rect x="320" y="80" width="260" height="130" rx="10" fill="#e6f4ea" stroke="#1e6b34"/>
+    <text x="450" y="140" font-size="40" font-weight="700" text-anchor="middle">0 / SAFE</text>
+    <text x="450" y="180" font-size="18" text-anchor="middle">SkillSpector static scan</text>
+    <rect x="610" y="80" width="260" height="130" rx="10" fill="#e8eef9" stroke="#14213d"/>
+    <text x="740" y="140" font-size="48" font-weight="700" text-anchor="middle">7</text>
+    <text x="740" y="180" font-size="18" text-anchor="middle">eval scenarios</text>
+  </g>
+</svg>
