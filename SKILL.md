@@ -1,18 +1,16 @@
 ---
 name: summarizing-meetings-to-actions
-description: >-
-  Converts a meeting transcript or notes into a concise summary, decisions, and assigned action items with owners and due dates, plus a ready-to-send recap. Use when the user has a transcript or notes and needs a summary, minutes, or follow-up actions.
+description: Converts a meeting transcript or notes into a concise summary, decisions, and assigned action items with owners and due dates, plus a ready-to-send recap. Use when the user has a transcript or notes and needs a summary, minutes, or follow-up actions.
 license: MIT
-allowed-tools: [Read, Grep, Glob]
+allowed-tools: Read, Grep, Glob
 metadata:
   version: 0.1.0
   category: Business Operations / Productivity
   maturity: beta
   owner: ACME
   deployment: Local-first
-  tags: [business, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity]
-compatibility: >-
-  Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
+  tags: "business, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity"
+compatibility: Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
 ---
 
 # Summarizing Meetings to Actions
