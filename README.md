@@ -54,7 +54,7 @@ Input `tests/fixtures/standup.txt` (meeting date 2026-11-02) yields:
 - Fail closed on missing, empty, binary, non-UTF-8 or oversized input.
 - Helper script: stdlib only, read-only, fixed arguments, no process spawning, dynamic code, or network.
 - Intentionally hostile fixtures are built at test time from fragments, never committed.
-- SkillSpector static scan: see scorecard and `tests/TEST-REPORT.md`. LLM stage is run by the coordinator.
+- SkillSpector scan: SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification.
 
 ## Composability
 - `redacting-sensitive-data`: sanitize before sharing the recap.

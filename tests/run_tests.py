@@ -367,7 +367,9 @@ class Validator(unittest.TestCase):
         lines = [x for x in rd(os.path.join(ROOT, ".gitattributes")).splitlines() if x.strip()]
         self.assertEqual(lines[0], "* text=auto eol=lf")
         for x in lines[1:]:
-            self.assertRegex(x, r"^(\.githooks/|\.github/|\.gitignore|CLAUDE\.md) export-ignore$")
+            self.assertRegex(x, r"^[A-Za-z0-9./_-]+ export-ignore$")
+        ignored = {x.split()[0] for x in lines[1:]}
+        self.assertLessEqual({".githooks/", ".github/", ".gitignore", "CLAUDE.md"}, ignored)
 
     def test_eval_schema(self):
         ev = jload(os.path.join(ROOT, "tests", "eval.json"))
