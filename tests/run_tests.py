@@ -364,12 +364,17 @@ class Validator(unittest.TestCase):
     def test_license_and_gitattributes(self):
         self.assertIn("MIT License", rd(os.path.join(ROOT, "LICENSE")))
         self.assertIn("ACME", rd(os.path.join(ROOT, "LICENSE")))
-        lines = [x for x in rd(os.path.join(ROOT, ".gitattributes")).splitlines() if x.strip()]
-        self.assertEqual(lines[0], "* text=auto eol=lf")
-        for x in lines[1:]:
-            self.assertRegex(x, r"^[A-Za-z0-9./_-]+ export-ignore$")
-        ignored = {x.split()[0] for x in lines[1:]}
-        self.assertLessEqual({".githooks/", ".github/", ".gitignore", "CLAUDE.md"}, ignored)
+        lines = rd(os.path.join(ROOT, ".gitattributes")).splitlines()
+        self.assertEqual(
+            [x for x in lines if x.strip()],
+            [
+                "* text=auto eol=lf",
+                ".githooks/ export-ignore",
+                ".github/ export-ignore",
+                ".gitignore export-ignore",
+                "CLAUDE.md export-ignore",
+            ],
+        )
 
     def test_eval_schema(self):
         ev = jload(os.path.join(ROOT, "tests", "eval.json"))
